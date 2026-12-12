@@ -1,6 +1,6 @@
 FROM alpine:edge
 ARG PKG="unbound"
-ARG VER="1.26.2-r0"
+ARG VER="1.26.3-r0"
 ARG USR="https://github.com/J-Siu"
 LABEL version=${VER}
 LABEL maintainers="[John Sing Dao Siu](${USR})"
